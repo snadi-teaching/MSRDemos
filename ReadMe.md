@@ -61,7 +61,7 @@ You probably never have to go that route unless you have something very specific
 /msrdemo/repos/elasticsearch# python ../../scripts/FindMergeConflicts.py 
 ```
 
-You should see this output:
+You should see an output similar to this (Exact info changes depending on when you run the script):
 
 ```
 09056ed3229ccf42ec006eae65b5941c75452ec4 Thu May 27 06:16:19 2021
